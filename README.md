@@ -1,56 +1,66 @@
-# Linux
+# Connect
 
-This project aims to familiarize you with Linux, particularly the Debian distribution, in a virtualized environment.
+This project focuses on understanding and configuring network settings in a virtualized environment, emphasizing IP address management and DHCP.
 
-## Objectives
+## Project Overview
 
-- Discover the Linux operating system and its use on servers
-- Learn the basics of virtualization with VirtualBox
-- Install and configure a Debian virtual machine
+In this project, you will:
+1. Set up a network environment using multiple virtual machines
+2. Understand network topologies and IP addressing
+3. Troubleshoot and resolve network conflicts
+4. Configure dynamic IP addressing
 
-## Prerequisites
+## Key Components
 
-- A computer capable of running VirtualBox
-- Available disk space for the virtual machine (minimum 10 GB recommended)
+### Virtual Machine Setup
+- Three VMs: box, machine1, and machine2
+- Network configuration including NAT and Internal Network
+
+### Network Concepts
+- Static vs Dynamic IP addressing
+- DHCP server functionality
+- Network Address Translation (NAT)
+
+### Troubleshooting
+- Identifying and resolving IP address conflicts
+- Testing network connectivity
 
 ## Project Steps
 
-1. Installing VirtualBox
-   - Download and install VirtualBox on your host system
+1. **VM Configuration**
+   - Set up the provided VMs in your virtualization software
+   - Ensure proper network settings for each VM
 
-2. Creating the Debian Virtual Machine
-   - Configure a new VM in VirtualBox
-   - Allocate resources (RAM, CPU, virtual hard drive)
+2. **Network Testing**
+   - Perform connectivity tests from machine2
+   - Analyze packet loss and connection quality
 
-3. Installing Debian
-   - Download the Debian ISO image (netinst version recommended)
-   - Start the VM and install Debian following the wizard
+3. **IP Conflict Resolution**
+   - Identify the cause of poor connectivity
+   - Change IP address to resolve conflicts
 
-4. Post-installation Configuration
-   - Update the system
-   - Install necessary tools
+4. **DHCP Configuration**
+   - Configure machine2 to obtain IP address dynamically
+   - Verify DHCP server functionality on the box VM
 
-5. Usage and Experimentation
-   - Familiarize yourself with the interface and basic commands
-   - Test different configurations
+## Learning Outcomes
 
-6. Proper Shutdown of the Virtual Machine
-   - Use VirtualBox's "ACPI Shutdown" function
+By completing this project, you will gain:
+- Practical experience in network configuration
+- Understanding of IP addressing and DHCP
+- Skills in network troubleshooting
+- Familiarity with virtual network environments
 
-## Resources
+## Tips for Success
 
-- [Debian Official Website](https://www.debian.org/)
-- [VirtualBox Documentation](https://www.virtualbox.org/wiki/Documentation)
+- Pay close attention to the network diagram provided
+- Use network diagnostic tools to understand connectivity issues
+- Experiment with different IP configurations to see their effects
 
-Feel free to experiment and explore the possibilities offered by Linux and virtualization!
+## Important Notes
 
-## Why This Project Matters
+- You will primarily work with machine2
+- Remember the login credentials provided
+- The initial setup intentionally includes an IP conflict to be resolved
 
-Understanding Linux and virtualization is crucial for modern software development and system administration. This project will help you:
-
-- Gain insight into server environments
-- Learn about operating system internals
-- Develop skills applicable to cloud computing
-- Enhance your ability to control and manage computer systems
-
-By completing this project, you'll be better equipped to work with various computing environments and understand the underlying technologies that power much of today's digital infrastructure.
+This project aims to provide hands-on experience with common network issues and their solutions. Don't hesitate to explore and experiment within the safe environment of your virtual machines!
